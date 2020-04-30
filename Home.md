@@ -3,7 +3,7 @@ Welcome to the R_collaboration wiki!
 ## Recommended packages
 
 Albert:
-- The [tidyverse](https://www.tidyverse.org/).
+- The [tidyverse](https://www.tidyverse.org/). When your code will be shared with others, try to avoid the use of packages beyond the default packages and **tidyverse**. This reduces the number of dependencies and amount of learning others will have to do deal with.
 
 Michiel: 
 - [sf](https://cran.r-project.org/web/packages/sf/index.html): encode spatial vector data
@@ -12,7 +12,11 @@ Michiel:
 - [wdi](https://cran.r-project.org/web/packages/wbstats/vignettes/Using_the_wbstats_package.html): World Development Indicators
 
 Tamas:
-- [wbstats ](https://cran.r-project.org/web/packages/wbstats/vignettes/Using_the_wbstats_package.html) is handy for obtaining Wold Bank data
+- [eurostat](https://cran.r-project.org/web/packages/eurostat/index.html): tools to download data from the [Eurostat database](http://ec.europa.eu/eurostat) together with search and manipulation utilities.
+- [OECD](https://cran.r-project.org/web/packages/OECD/index.html): search and Extract Data from the OECD.
+- [Quandl](https://cran.r-project.org/web/packages/Quandl/index.html): API Wrapper for [Quandl.com](https://www.quandl.com).
+- [wbstats](https://cran.r-project.org/web/packages/wbstats/vignettes/Using_the_wbstats_package.html) is handy for obtaining Wold Bank data
+- [zoo](https://cran.r-project.org/web/packages/zoo/index.html) for time series, data handling, and easy interpolation.
 
 ## Recommended reading
 
