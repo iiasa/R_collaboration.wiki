@@ -16,7 +16,7 @@ Tamas:
 
 ## Recommended reading
 
-Abert:
+Albert:
 
 - [Happy Git and GitHub for the useR](https://happygitwithr.com/).
 - [R for Data Science](https://r4ds.had.co.nz/).
