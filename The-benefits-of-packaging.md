@@ -8,4 +8,4 @@ When you have a set of related R functions and possibly test data, consider putt
 
 For an example see Michiel's **[globiomvis](https://github.com/iiasa/globiomvis)** package and [its website](https://iiasa.github.io/globiomvis/). Note that for that package we set up automated deployment of the documentation using Travis as per [this guide](https://www.datacamp.com/community/tutorials/cd-package-docs-pkgdown-travis) which provides the benefit of not having to rebuild the site manually when you change documentation.
 
-To learn all about packaging, see the [R Packages book](http://r-pkgs.had.co.nz) by Hadley Wickham. The book is available online and in paper form.
+To learn all about packaging, see the [R Packages book](https://r-pkgs.org/). The book is available in paper form, but the link given is to the online work-in-progress 2nd edition, and as such should contain the most up-to-date information.
