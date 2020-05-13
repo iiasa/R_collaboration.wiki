@@ -1,4 +1,4 @@
-ERD presentations discussing R are located on the P: drive. These cannot be linked from GitHub. Instead copy and paste a presentation paths into File Explorer.
+ERD presentations discussing R are located on the P: drive. These cannot be linked from GitHub. Instead copy and paste a presentation path into File Explorer.
 
 Michiel:
 * Presentation on **[globiomvis](https://iiasa.github.io/globiomvis/)**: `P:\globiom\ERD\Meetings\Presentations\2020\van_dijk_globiomvis_package.html`
