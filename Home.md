@@ -3,7 +3,7 @@ Welcome to the R_collaboration wiki!
 ## Recommended packages
 
 Albert:
-- The [tidyverse](https://www.tidyverse.org/). When your code will be shared with others, try to avoid the use of packages beyond the default packages and **tidyverse**. This reduces the number of dependencies and amount of learning others will have to do deal with.
+- The [tidyverse](https://www.tidyverse.org/). When your code will be shared with others, try to limit &mdash; as much as possible &mdash; the use of packages beyond the default packages and **tidyverse**. This reduces the number of dependencies and amount of learning others will have to do deal with.
 
 Michiel: 
 - [sf](https://cran.r-project.org/web/packages/sf/index.html): encode spatial vector data
