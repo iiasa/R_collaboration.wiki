@@ -1,5 +1,11 @@
 Welcome to the R_collaboration wiki!
 
+## Learning R
+
+The [R project website](https://www.r-project.org/) has an [Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html) manual.
+
+RStudio has a [learning resources page](https://education.rstudio.com/learn/) for beginners, intermediate users, and experts that is more centered on RStudio products and packages.
+
 ## Recommended packages
 
 Albert:
