@@ -6,3 +6,4 @@ Michiel:
 Albert:
 * Presentation on the tidyverse: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Exploring_the_Tidyverse.html`
 * Presentation on RStudio: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Leveraging-RStudio.html`
+* Presentation on reproducible research with R Markdown: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Leveraging-RStudio.html`
