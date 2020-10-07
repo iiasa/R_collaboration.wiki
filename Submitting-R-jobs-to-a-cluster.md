@@ -1,4 +1,4 @@
 If you have to do many computations that can be broken into loosely coupled parallel parts, then cluster computing can vastly speed up your work.
-At IIASA we have compute clusters managed through HTCondor. These are documented on the [Computing on Clusters wiki](https://iiasahub.sharepoint.com/sites/computecluster). Please read that site for details information on the available clusters, obtaining access, and installing HTCondor.
+At IIASA we have compute clusters managed through [HTCondor](https://research.cs.wisc.edu/htcondor/). These are documented on the [Computing on Clusters wiki](https://iiasahub.sharepoint.com/sites/computecluster). Please read that site for detailed information on the available clusters, obtaining access, and installing HTCondor.
 
 R scripts for submitting R jobs through HTCondor are available in the [Condor_run_R](https://github.com/iiasa/Condor_run_R) GitHub repository. It includes a trial R job in the `test_basic` subdirectory. After installing HTCondor and obtaining cluster access, try the test job to see if everything is working.
