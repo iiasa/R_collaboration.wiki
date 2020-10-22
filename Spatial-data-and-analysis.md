@@ -1,0 +1,1 @@
+On 22-Oct-2020, [Martin Jung](https://github.com/orgs/iiasa/people/Martin-Jung) gave a comprehensive training presentation on spatial data and analysis in R and made the presentation slide and self-learning materials available on [this website](https://martin-jung.github.io/CDAT_Materials/SpatialDataAnalysis_withR/index.html).
