@@ -4,8 +4,8 @@ Michiel:
 * Presentation on **[globiomvis](https://iiasa.github.io/globiomvis/)**: `P:\globiom\ERD\Meetings\Presentations\2020\van_dijk_globiomvis_package.html`
 
 Albert:
-* Presentation on the tidyverse: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Exploring_the_Tidyverse.html`
-* Presentation on RStudio: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Leveraging-RStudio.html`
+* Presentation on the [tidyverse](https://www.tidyverse.org/): `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Exploring_the_Tidyverse.html`
+* Presentation on [RStudio](https://rstudio.com/): `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Leveraging-RStudio.html`
 * Presentation on reproducible research with R Markdown: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Authoring_with_R.html`
 
 Martin:
