@@ -24,6 +24,9 @@ Tamas:
 - [wbstats](https://cran.r-project.org/web/packages/wbstats/vignettes/Using_the_wbstats_package.html) is handy for obtaining Wold Bank data
 - [zoo](https://cran.r-project.org/web/packages/zoo/index.html) for time series, data handling, and easy interpolation.
 
+Eleanor:
+- [packrat](https://rstudio.github.io/packrat/) or its successor[renv](https://rstudio.github.io/renv/articles/renv.html) for dependency management.
+
 ## Recommended reading
 
 Albert:
