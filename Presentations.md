@@ -1,4 +1,4 @@
-ERD presentations discussing R are located on the P: drive. These cannot be linked from GitHub. Instead copy and paste a presentation path into File Explorer.
+Presentations discussing R, some of these cannot be linked from GitHub on account of format restrictions and hence were put on the P: drive. Instead copy and paste a presentation path into File Explorer.
 
 Michiel:
 * Presentation on **[globiomvis](https://iiasa.github.io/globiomvis/)**: `P:\globiom\ERD\Meetings\Presentations\2020\van_dijk_globiomvis_package.html`
@@ -7,3 +7,6 @@ Albert:
 * Presentation on the tidyverse: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Exploring_the_Tidyverse.html`
 * Presentation on RStudio: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Leveraging-RStudio.html`
 * Presentation on reproducible research with R Markdown: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Authoring_with_R.html`
+
+Martin:
+* [Training presentation](https://martin-jung.github.io/CDAT_Materials/SpatialDataAnalysis_withR/lecture.html) on geospatial analysis in R. Also see the [supporting website](https://martin-jung.github.io/CDAT_Materials/SpatialDataAnalysis_withR/index.html).
