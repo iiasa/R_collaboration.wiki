@@ -1,0 +1,1 @@
+It is good to stick to a coding style throughout a project. The [Tidyverse Style Guide](https://style.tidyverse.org/) provides a good style to use, and describes tooling for checking style and restyling. [Google's R Style Guide](https://google.github.io/styleguide/Rguide.html) has some specializations of the the Tidyverse style that you may wish to adopt.
