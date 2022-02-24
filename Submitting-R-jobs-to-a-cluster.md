@@ -1,6 +1,0 @@
-If you have to do many computations that can be broken into loosely coupled parallel parts, then cluster computing can vastly speed up your work.
-At IIASA we have compute clusters managed through [HTCondor](https://research.cs.wisc.edu/htcondor/). These are documented on the [Computing on Clusters wiki](https://iiasahub.sharepoint.com/sites/computecluster). Please read that site for detailed information on the available clusters, obtaining access, and installing HTCondor.
-
-R scripts for submitting R jobs through HTCondor are available in the [Condor_run_R](https://github.com/iiasa/Condor_run_R) GitHub repository. To get started, please carefully read the [README of the repo](https://github.com/iiasa/Condor_run_R/blob/master/README.md). The repo includes a test job in the [`test_basic`](https://github.com/iiasa/Condor_run_R/tree/master/test_basic) subdirectory. After installing HTCondor and obtaining cluster access, try this test job first to see if everything is working. Then define your job in analogous fashion by specializing copies of the scripts and configuration.
-
-If you have problems with submitting jobs, please read [this troubleshooting guidance](https://github.com/iiasa/Condor_run_R#troubleshooting). Note that the Condor pool password for the Limpopo cluster is `forcondor`.
