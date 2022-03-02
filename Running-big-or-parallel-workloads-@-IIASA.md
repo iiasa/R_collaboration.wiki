@@ -1,7 +1,46 @@
+## Infrastructure
+
 IIASA has servers that can handle R (and other) workloads requiring much memory, many-core [symmetric multi processing](https://en.wikipedia.org/wiki/Symmetric_multiprocessing), the parallel processing of many similar jobs, and have fast storage. You can leverage these resources for your research.
 
 Interactive use of the big `hpg901` Linux server is one option. Interactive use of the biggish Windows servers (`ebro`, `ebro2`, `ebro3`, and `ebro4`) via a remote desktop connection is another. However interactive use has as limitation that your workloads compete for resources with other users. System overload and out-of-memory conditions can and do occur. Moreover, these servers have limited capabilities.
 
 At IIASA we also have compute clusters managed through [HTCondor](https://research.cs.wisc.edu/htcondor/). These are documented on the [Computing on Clusters wiki](https://iiasahub.sharepoint.com/sites/computecluster) and include servers with up to 1TB of memory, 64 cores with 128 threads, and fast locally-attached solid state disks. HTCondor brokers resource allocation so that your jobs get what they need without the risk of conflicts or overload.
 
-R scripts for submitting jobs through HTCondor are available in the [Condor_run_R](https://github.com/iiasa/Condor_run_R) GitHub repository. To get started, read the [introductory documentation](https://github.com/iiasa/Condor_run_R/blob/master/README.md#Introduction). If you have problems with submitting jobs, see the [troubleshooting guidance](https://github.com/iiasa/Condor_run_R/troubleshooting.md). Note that the Condor pool password for the Limpopo/ESM cluster is `forcondor`.
+Note that the Condor pool password for the Limpopo/ESM cluster is `forcondor`.
+
+## Submitting HTCondor jobs
+
+[Submitting a job to a HTCondor cluster](https://htcondor.readthedocs.io/en/feature/users-manual/submitting-a-job.html) is done through the [`condor_submit`](https://htcondor.readthedocs.io/en/feature/man-pages/condor_submit.html) command. But this can involve quite a bit of setup and management effort when many related jobs and/or many files need to be included in the submission.
+
+To reduce this effort, [well-documented submission scripts](https://github.com/iiasa/Condor_run_R) are available that come pre-configured for the Limpopo cluster. To get started with these scripts, read the [introductory documentation](https://github.com/iiasa/Condor_run_R/blob/master/README.md#Introduction). If you have problems with submitting jobs, see the [troubleshooting guidance](https://github.com/iiasa/Condor_run_R/troubleshooting.md).
+
+There are some pre-installed R packages on Limpopo as listed here: https://iiasahub.sharepoint.com/sites/computecluster/Pages/Software%20on%20Limpopo.aspx
+
+## Network drives
+
+One way of making required data or packages available to your jobs is via network drives. HTCondor jobs can ["run as owner"](https://github.com/iiasa/Condor_run_R/blob/master/configuring.md#run_as_owner) and thus can be given access to the same network drives as you. On Windows execute hosts, appropriate drive letters will need to be mapped to network drives. The mappings may not be present, in which case the `net use` command can help. On your local Windows machine, issue `net use` without parameters in a Command Prompt, and you will see a listing of mappings. You can then replicate one of those mappings by issuing
+```
+net use <letter>: <\\...>
+```
+on the execute host before your job is run, for example somewhere in the batch file that launches the job. If you use the before-mentioned submission scripts, this is done by overriding the [`BAT_TEMPLATE`](https://github.com/iiasa/Condor_run_R/blob/master/configuring.md#bat_template).
+
+Beware, network drives are relatively slow and sometimes there are network dropouts. Your jobs may run slow and are more likely to fail when using them. Sending all files you need along with your job submission is more robust, and the mentioned submission scripts provide [a convenient means](https://github.com/iiasa/Condor_run_R#function-of-submit-scripts) of doing so.
+
+## Provisioning R packages
+
+The R workload that your submit via HTCondor will typically need make use of several R packages. Some of these may already be preinstalled on execute hosts. For a list of what is preinstalled on the Limpopo cluster, see [here](https://iiasahub.sharepoint.com/sites/computecluster/Pages/Software%20on%20Limpopo.aspx).
+
+One way to access more packages is to add a network directory to `.libPaths` so that both your locally-tested jobs can run on the cluster and access the same packages. E.g. by adding something like
+```
+environment(.libPaths)$.lib.loc = c("H:/R/win-library/4.1",environment(.libPaths)$.lib.loc)
+```
+to your R script.
+
+Another option is to [install packages as required](https://stackoverflow.com/questions/52574339/best-way-to-install-required-packages-in-r) on the execute host. But for this the execute host will need to be able to reach a CRAN mirror and have a default CRAN mirror pre-configured. If no default is configured, you can use
+```
+install.packages("myPackageName", repos=c("https://cloud.r-project.org"))
+```
+or alternatively specify a default mirror in your `.Rprofile` as follows
+```
+options(repos = c(CRAN = "https://cloud.r-project.org"))
+```
