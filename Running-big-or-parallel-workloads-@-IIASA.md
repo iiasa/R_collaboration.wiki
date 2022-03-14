@@ -30,13 +30,13 @@ Beware, network drives are relatively slow and sometimes there are network dropo
 
 The R workload that your submit via HTCondor will typically need make use of several R packages. Some of these may already be preinstalled on execute hosts. For a list of what is preinstalled on the Limpopo cluster, see [here](https://iiasahub.sharepoint.com/sites/computecluster/Pages/Software%20on%20Limpopo.aspx).
 
-One way to access more packages is to add a network directory to `.libPaths` so that both your locally-tested jobs can run on the cluster and access the same packages. E.g. by adding something like
+One way to access more packages is to add a network directory to `.libPaths` so that submitted jobs can access the same packages as available to your local R environment. E.g. by adding something like
 ```
 environment(.libPaths)$.lib.loc = c("H:/R/win-library/4.1",environment(.libPaths)$.lib.loc)
 ```
 to your R script.
 
-Another option is to [install packages as required](https://stackoverflow.com/questions/52574339/best-way-to-install-required-packages-in-r) on the execute host. But for this the execute host will need to be able to reach a CRAN mirror and have a default CRAN mirror pre-configured. If no default is configured, you can use
+Another option is to [install packages as required](https://stackoverflow.com/questions/52574339/best-way-to-install-required-packages-in-r) in your pesonal R environment on the execute host. But for that, the execute host will need to be able to reach a [CRAN mirror](https://cran.r-project.org/mirrors.html) and have a default CRAN mirror pre-configured. If no default is configured, you can use
 ```
 install.packages("myPackageName", repos=c("https://cloud.r-project.org"))
 ```
