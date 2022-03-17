@@ -6,8 +6,6 @@ Interactive use of the big `hpg901` Linux server is one option. Interactive use 
 
 At IIASA we also have compute clusters managed through [HTCondor](https://research.cs.wisc.edu/htcondor/). These are documented on the [Computing on Clusters wiki](https://iiasahub.sharepoint.com/sites/computecluster) and include servers with up to 1TB of memory, 64 cores with 128 threads, and fast locally-attached solid state disks. HTCondor brokers resource allocation so that your jobs get what they need without the risk of conflicts or overload.
 
-Note that the Condor pool password for the Limpopo/ESM cluster is `forcondor`.
-
 ## Submitting HTCondor jobs
 
 [Submitting a job to a HTCondor cluster](https://htcondor.readthedocs.io/en/feature/users-manual/submitting-a-job.html) is done through the [`condor_submit`](https://htcondor.readthedocs.io/en/feature/man-pages/condor_submit.html) command. But this can involve quite a bit of setup and management effort when many related jobs and/or many files need to be included in the submission.
