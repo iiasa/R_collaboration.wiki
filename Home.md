@@ -15,14 +15,14 @@ Michiel:
 - [sf](https://cran.r-project.org/web/packages/sf/index.html): encode spatial vector data
 - [raster](https://cran.r-project.org/web/packages/raster/raster.pdf) and the more modern [stars](https://cran.r-project.org/web/packages/stars/index.html) for geospatial raster data
 - [countrycode](https://cran.r-project.org/web/packages/countrycode/countrycode.pdf): convert country names and country codes
-- [wdi](https://cran.r-project.org/web/packages/wbstats/vignettes/Using_the_wbstats_package.html): World Development Indicators
+- [wdi](https://cran.r-project.org/web/packages/wbstats): World Development Indicators
 
 Tamas:
-- [eurostat](https://cran.r-project.org/web/packages/eurostat/index.html): tools to download data from the [Eurostat database](http://ec.europa.eu/eurostat) together with search and manipulation utilities.
-- [OECD](https://cran.r-project.org/web/packages/OECD/index.html): search and Extract Data from the OECD.
-- [Quandl](https://cran.r-project.org/web/packages/Quandl/index.html): API Wrapper for [Quandl.com](https://www.quandl.com).
-- [wbstats](https://cran.r-project.org/web/packages/wbstats/vignettes/Using_the_wbstats_package.html) is handy for obtaining Wold Bank data
-- [zoo](https://cran.r-project.org/web/packages/zoo/index.html) for time series, data handling, and easy interpolation.
+- [eurostat](https://cran.r-project.org/web/packages/eurostat): tools to download data from the [Eurostat database](http://ec.europa.eu/eurostat) together with search and manipulation utilities.
+- [OECD](https://cran.r-project.org/web/packages/OECD): search and Extract Data from the OECD.
+- [Quandl](https://cran.r-project.org/web/packages/Quandl): API Wrapper for [Quandl.com](https://www.quandl.com).
+- [wbstats](https://cran.r-project.org/web/packages/wbstats) is handy for obtaining Wold Bank data
+- [zoo](https://cran.r-project.org/web/packages/zoo) for time series, data handling, and easy interpolation.
 
 Eleanor:
 - [packrat](https://rstudio.github.io/packrat/) or its successor [renv](https://rstudio.github.io/renv/articles/renv.html) for dependency management.
