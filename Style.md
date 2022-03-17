@@ -1,1 +1,3 @@
 It is good to stick to a coding style throughout a project. The [Tidyverse Style Guide](https://style.tidyverse.org/) provides a good style to use, and describes tooling for checking style and restyling. [Google's R Style Guide](https://google.github.io/styleguide/Rguide.html) has some specializations of the the Tidyverse style that you may wish to adopt.
+
+RStudio can format R code via menu item Code -> Reformat Code or 'Ctrl + Shift + A'. Alternatively, the [styler](https://cran.r-project.org/web/packages/styler) package [provides RStudio addins](https://styler.r-lib.org/articles/styler.html).
