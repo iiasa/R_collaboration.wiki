@@ -33,3 +33,5 @@ Albert:
 
 - [Happy Git and GitHub for the useR](https://happygitwithr.com/).
 - [R for Data Science](https://r4ds.had.co.nz/).
+- [GitHub actions with R](https://orchid00.github.io/actions_sandbox/).
+  * See also [this repository with GitHub actions for R](https://github.com/r-lib/actions#github-actions-for-the-r-language).
