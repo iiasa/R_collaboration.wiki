@@ -9,4 +9,4 @@ Albert:
 * Presentation on reproducible research with R Markdown: `P:\globiom\ERD\Meetings\Presentations\2020\Brouwer - Authoring_with_R.html`
 
 Martin:
-* [Training presentation](https://martin-jung.github.io/CDAT_Materials/SpatialDataAnalysis_withR/lecture.html) on spatial data and analysis in R. Also see the [supporting website](https://martin-jung.github.io/CDAT_Materials/SpatialDataAnalysis_withR/index.html).
+* [Training presentation](https://martin-jung.github.io/Training_Materials/SpatialDataAnalysis_withR/lecture.html) on spatial data and analysis in R. Also see the [supporting website](https://martin-jung.github.io/Training_Materials/SpatialDataAnalysis_withR/index.html).
