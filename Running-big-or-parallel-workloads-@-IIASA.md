@@ -16,7 +16,9 @@ There are some pre-installed R packages on Limpopo as listed here: https://iiasa
 
 ## Network drives
 
-One way of making required data or packages available to your jobs is via network drives. HTCondor jobs can ["run as owner"](https://github.com/iiasa/Condor_run_R/blob/master/configuring.md#run_as_owner) and thus can be given access to the same network drives as you. On Windows execute hosts, appropriate drive letters will need to be mapped to network drives. The mappings may not be present, in which case the `net use` command can help. On your local Windows machine, issue `net use` without parameters in a Command Prompt, and you will see a listing of mappings. You can then replicate one of those mappings by issuing
+One way of making required data or packages available to your jobs is via network drives. HTCondor jobs can ["run as owner"](https://github.com/iiasa/Condor_run_R/blob/master/configuring.md#run_as_owner) and thus can be given access to the same network drives as you. On Windows execute hosts, appropriate drive letters will need to be mapped to network drives.
+
+**Beware:** drive letter mappings may not be present on execute hosts. At IIASA, a profile script is run when a user starts an interactive session (e.g. via a Remote Desktop Connection). But jobs submitted through HTCondor are likely be sent to execute hosts to which you never made an interactive connect. The safest approach is therefore explictly map drive letters via the `net use` command can help. On your local Windows machine, issue `net use` command without parameters in a Command Prompt, and you will see a listing of mappings. You can then replicate one of those mappings by issuing
 ```
 net use <letter>: <\\...>
 ```
@@ -26,7 +28,7 @@ Beware, network drives are relatively slow and sometimes there are network dropo
 
 ## Provisioning R packages
 
-The R workload that your submit via HTCondor will typically need make use of several R packages. Some of these may already be preinstalled on execute hosts. For a list of what is preinstalled on the Limpopo cluster, see [here](https://iiasahub.sharepoint.com/sites/computecluster/Pages/Software%20on%20Limpopo.aspx).
+The R workload that your submit via HTCondor will typically need make to use of several R packages. Some of these may already be preinstalled on execute hosts. For a list of what is preinstalled on the Limpopo cluster, see [here](https://iiasahub.sharepoint.com/sites/computecluster/Pages/Software%20on%20Limpopo.aspx).
 
 One way to access more packages is to add a network directory to `.libPaths` so that submitted jobs can access the same packages as available to your local R environment. E.g. by adding something like
 ```
@@ -34,7 +36,7 @@ environment(.libPaths)$.lib.loc = c("H:/R/win-library/4.1",environment(.libPaths
 ```
 to your R script.
 
-Another option is to [install packages as required](https://stackoverflow.com/questions/52574339/best-way-to-install-required-packages-in-r) in your pesonal R environment on the execute host. But for that, the execute host will need to be able to reach a [CRAN mirror](https://cran.r-project.org/mirrors.html) and have a default CRAN mirror pre-configured. If no default is configured, you can use
+Another option is to [install packages as required](https://stackoverflow.com/questions/52574339/best-way-to-install-required-packages-in-r) in your pesonal R environment on the execute host. But for that, the execute host will need to be able to reach a [CRAN mirror](https://cran.r-project.org/mirrors.html) and have a default CRAN mirror pre-configured. If no default is configured (it is configured for the Limpopo cluster), you can use
 ```
 install.packages("myPackageName", repos=c("https://cloud.r-project.org"))
 ```
@@ -42,3 +44,7 @@ or alternatively specify a default mirror in your `.Rprofile` as follows
 ```
 options(repos = c(CRAN = "https://cloud.r-project.org"))
 ```
+
+### Provisioning packages via [renv](https://rstudio.github.io/renv/) and [Condor_run_R](https://github.com/iiasa/Condor_run_R)
+
+With [renv](https://rstudio.github.io/renv/) you can maintain a package library local to your R project. With [Condor_run_R](https://github.com/iiasa/Condor_run_R) you can easily bundle up your entire R project tree for submission through HTCondor. The bundle is extracted on the execute host when a job launches, thereby replicating the R project tree including the package library.
