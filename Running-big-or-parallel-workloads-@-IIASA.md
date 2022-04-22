@@ -18,13 +18,13 @@ There are some pre-installed R packages on Limpopo as listed here: https://iiasa
 
 One way of making required data or packages available to your jobs is via network drives. HTCondor jobs can ["run as owner"](https://github.com/iiasa/Condor_run_R/blob/master/configuring.md#run_as_owner) and thus can be given access to the same network drives as you. On Windows execute hosts, appropriate drive letters will need to be mapped to network drives.
 
-**Beware:** drive letter mappings may not be present on execute hosts. At IIASA, a profile script is run when a user starts an interactive session (e.g. via a Remote Desktop Connection). But jobs submitted through HTCondor are likely be sent to execute hosts to which you never made an interactive connect. The safest approach is therefore explictly map drive letters via the `net use` command can help. On your local Windows machine, issue `net use` command without parameters in a Command Prompt, and you will see a listing of mappings. You can then replicate one of those mappings by issuing
+**Beware:** drive letter mappings may not be present on execute hosts. At IIASA, a profile script is run when a user starts an interactive session (e.g. via a Remote Desktop Connection). But jobs submitted through HTCondor are likely go be sent to execute hosts to which you never made an interactive connection. The safest approach is therefore explictly map drive letters via the `net use` command can help. On your local Windows machine, issue `net use` command without parameters in a Command Prompt, and you will see a listing of mappings. You can then replicate one of those mappings by issuing
 ```
 net use <letter>: <\\...>
 ```
 on the execute host before your job is run, for example somewhere in the batch file that launches the job. If you use the before-mentioned submission scripts, this is done by overriding the [`BAT_TEMPLATE`](https://github.com/iiasa/Condor_run_R/blob/master/configuring.md#bat_template).
 
-Beware, network drives are relatively slow and sometimes there are network dropouts. Your jobs may run slow and are more likely to fail when using them. Sending all files you need along with your job submission is more robust, and the mentioned submission scripts provide [a convenient means](https://github.com/iiasa/Condor_run_R#function-of-submit-scripts) of doing so.
+Note that network drives are relatively slow and sometimes there are network dropouts. Your jobs may run slow and are more likely to fail when using them. Sending all files you need along with your job submission is more robust, and the mentioned submission scripts provide [a convenient means](https://github.com/iiasa/Condor_run_R#function-of-submit-scripts) of doing so.
 
 ## Provisioning R packages
 
