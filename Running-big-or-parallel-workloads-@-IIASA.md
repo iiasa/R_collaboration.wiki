@@ -47,4 +47,4 @@ options(repos = c(CRAN = "https://cloud.r-project.org"))
 
 ### Provisioning packages via [renv](https://rstudio.github.io/renv/) and [Condor_run_R](https://github.com/iiasa/Condor_run_R)
 
-With [renv](https://rstudio.github.io/renv/) you can maintain a package library local to your R project. With [Condor_run_R](https://github.com/iiasa/Condor_run_R) you can easily bundle up your entire R project tree for submission through HTCondor. The bundle is extracted on the execute host when a job launches, thereby replicating the R project tree including the package library.
+With [renv](https://rstudio.github.io/renv/) you can maintain a package library local to your R project (on your development machine). With [Condor_run_R](https://github.com/iiasa/Condor_run_R) you can easily bundle up your entire R project tree for submission through HTCondor. The bundle is extracted on the execute host when a job launches, thereby replicating the R project tree including the package library.
