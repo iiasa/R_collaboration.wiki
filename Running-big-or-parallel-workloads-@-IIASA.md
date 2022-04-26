@@ -48,3 +48,9 @@ options(repos = c(CRAN = "https://cloud.r-project.org"))
 ### Provisioning packages via [renv](https://rstudio.github.io/renv/) and [Condor_run_R](https://github.com/iiasa/Condor_run_R)
 
 With [renv](https://rstudio.github.io/renv/) you can maintain a package library local to your R project (on your development machine). With [Condor_run_R](https://github.com/iiasa/Condor_run_R) you can easily bundle up your entire R project tree for submission through HTCondor. The bundle is extracted on the execute host when a job launches, thereby replicating the R project tree including the package library.
+
+#### Handling package conflicts using renv
+An alternative to provide packages in the event of conflicts between the R project's libraries on the development machine and the execute host (e.g. GAMS libraries used in gdxrrw) is to leverage both libraries preinstalled on execute hosts and in the bundle produced by renv. Similar to the the approach detailed above, this can be achieved by adding the renv library to `.libPaths`, for example:
+```
+environment(.libPaths)$.lib.loc = c("renv/library/R-4.X/XXX/",environment(.libPaths)$.lib.loc)
+```
