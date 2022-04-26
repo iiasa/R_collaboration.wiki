@@ -52,5 +52,5 @@ With [renv](https://rstudio.github.io/renv/) you can maintain a package library 
 #### Handling package conflicts using renv
 An alternative to provide packages in the event of conflicts between the R project's libraries on the development machine and the execute host (e.g. GAMS libraries used in gdxrrw) is to leverage both libraries preinstalled on execute hosts and in the bundle produced by renv. Similar to the the approach detailed above, this can be achieved by adding the renv library to `.libPaths`, for example:
 ```
-environment(.libPaths)$.lib.loc = c("renv/library/R-4.X/XXX/",environment(.libPaths)$.lib.loc)
+environment(.libPaths)$.lib.loc = c(renv::paths$library(),environment(.libPaths)$.lib.loc)
 ```
