@@ -2,7 +2,7 @@
 
 IIASA has servers that can handle R (and other) workloads requiring much memory, many-core [symmetric multi processing](https://en.wikipedia.org/wiki/Symmetric_multiprocessing), the parallel processing of many similar jobs, and have fast storage. You can leverage these resources for your research.
 
-Interactive use of the big `hpg901` Linux server is one option. Interactive use of the biggish Windows servers (`ebro`, `ebro2`, `ebro3`, and `ebro4`) via a remote desktop connection is another. However interactive use has as limitation that your workloads compete for resources with other users. System overload and out-of-memory conditions can and do occur. Moreover, these servers have limited capabilities.
+Interactive use of the big `hpg914` Linux server is one option. Interactive use of the biggish Windows servers (`ebro1-ebro5`) via a remote desktop connection is another. However interactive use has as limitation that your workloads compete for resources with other users. System overload and out-of-memory conditions can and do occur. Moreover, these servers have limited capabilities.
 
 At IIASA we also have compute clusters managed through [HTCondor](https://research.cs.wisc.edu/htcondor/). These are documented on the [Computing on Clusters wiki](https://iiasahub.sharepoint.com/sites/computecluster) and include servers with up to 1TB of memory, 64 cores with 128 threads, and fast locally-attached solid state disks. HTCondor brokers resource allocation so that your jobs get what they need without the risk of conflicts or overload.
 
